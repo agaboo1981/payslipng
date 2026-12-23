@@ -12,6 +12,22 @@ A static, offline-capable web app that helps Nigerian small employers run monthl
   - CSV exports and a JSON backup you can export and import.
 - **Free:** up to 3 employees. **Pro:** unlimited employees with a one-time licence key.
 
+## Screenshots
+
+The payslip and remittance schedule show example payroll data.
+
+**Mobile start screen**
+
+<img src="screenshots/01-landing-mobile.png" width="360" alt="PayslipNG on a phone, with navigation tabs and the employer details form.">
+
+**Printable payslip**
+
+![Example payslip with earnings and deductions in separate columns above the net pay total.](screenshots/02-payslip.png)
+
+**Monthly remittance schedule**
+
+![Example monthly remittance schedule with employee deductions, pension contributions and PAYE totals by state.](screenshots/03-remittance-schedule.png)
+
 ## Tax sources (verified 11 Nov 2026)
 - Nigeria Tax Act 2025 (Act No. 7, Official Gazette No. 117, 26 June 2025), **section 30** (eligible deductions and rent relief) and the **Fourth Schedule** (rates). The text was read at accountants.ng/acts/nigeria-tax-act-2025/30/ and /schedule-4/, and also in the gazette copy at tat.gov.ng.
 - PwC Worldwide Tax Summaries, *Nigeria – Individual – Sample personal income tax calculation* and *Deductions* (last reviewed 29 May 2026). `tests/tax.test.js` reproduces the worked example exactly: ₦25m gross, ₦2m rent, 8% pension → taxable ₦22.6m, PAYE ₦4,176,000.
@@ -64,7 +80,6 @@ node tests/tax.test.js
 - [Roadmap](ROADMAP.md)
 - [Changelog](CHANGELOG.md)
 - [Growth and launch drafts](docs/GROWTH.md)
-- Screenshots are in the `screenshots/` folder.
 
 ## License
 
