@@ -40,3 +40,32 @@ There are no accounts, cookies, analytics or network requests. The Content-Secur
 - It does not compute benefits-in-kind, gratuity or termination payments, NSITF or ITF (employer levies), or any minimum-wage exemption.
 - It does not file returns or make payments. Output formats are generic, not any specific state IRS or PenCom upload template.
 - The licence check is client-side only.
+
+
+## Live demo and project status
+
+Try it: https://agaboo1981.github.io/payslipng/ (use fictional data when testing).
+
+PayslipNG is a new, small open-source project maintained by one person. Feedback, bug reports, and contributions are welcome; please do not rely on it as official tax advice.
+
+![CI](https://github.com/agaboo1981/payslipng/actions/workflows/ci.yml/badge.svg)
+
+## Tests
+
+```bash
+node tests/tax.test.js
+```
+
+## Contributing and community
+
+- [Contributing guide](CONTRIBUTING.md)
+- [Code of conduct](CODE_OF_CONDUCT.md)
+- [Security policy](SECURITY.md)
+- [Roadmap](ROADMAP.md)
+- [Changelog](CHANGELOG.md)
+- [Growth and launch drafts](docs/GROWTH.md)
+- Screenshots are in the `screenshots/` folder.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
