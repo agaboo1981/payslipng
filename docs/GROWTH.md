@@ -39,3 +39,8 @@ Rotate: launch/problem, technical lesson, demo, contributor call. Repurpose each
 ## Weekly rhythm
 
 - Mon: fix/ship one small thing. Wed: LinkedIn lesson/demo. Fri: contributor call or changelog. Monthly: one long-form post and one community launch. Track real signals only: demo visits if you add privacy-friendly analytics, issues opened, PRs, and returning users who tell you.
+
+
+## LinkedIn wording — all countries welcome (use this)
+
+"🌍 All countries are welcome to PayslipNG — not only Ghana, Kenya and the UK. Those are examples only. Nigeria is the first country pack, and any contributor, anywhere, can add a pack for their country. Know your country's payroll rules? Open an issue for your country (any country) or send a pull request."
