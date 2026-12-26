@@ -93,4 +93,9 @@ PayslipNG is expanding from a Nigeria-only tool into a global, open-source, offl
 - **Nigeria is the first country pack** and the reference implementation (PAYE, pension, NHF/NHIS).
 - Each country pack should define its tax bands, statutory deductions, pension/social contributions, currency, payslip fields, and remittance outputs, with sources cited.
 - **Contributors: add your country.** Open or claim a country-pack issue, follow [CONTRIBUTING.md](CONTRIBUTING.md), include tests with worked examples, and keep calculations local/offline-first with no sign-up and no server.
-- Planned packs include Ghana, Kenya, and the UK — see the open `good first issue` country-pack issues.
+- **All countries are welcome.** Ghana, Kenya, and the UK are examples only — not the only countries. Any contributor can add a pack for any country — see the open `good first issue` country-pack issues.
+
+
+## All countries welcome 🌍
+
+**All countries are welcome — not only Ghana, Kenya and the UK.** Those three are examples only, not the only planned packs and not a limit. Nigeria is the first pack. If you know your country's payroll rules, you are welcome to add a country pack for **any country** — wherever you are. Open an issue for your country (any country) or send a pull request adding your pack.
