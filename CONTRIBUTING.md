@@ -34,3 +34,14 @@ Use the issue templates. Never include real employee names, salaries, bank detai
 ## Code of conduct
 
 Participation is governed by [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
+
+
+## Add your country pack
+
+PayslipNG is a global open-source payroll project organized as country packs; **Nigeria is the first pack** and reference implementation. To add a country:
+
+1. Open or claim a country-pack issue (for example Ghana, Kenya, or the UK) so work is not duplicated.
+2. Cite official sources for tax bands, statutory deductions, pension/social contributions, currency, payslip fields, and remittance outputs, with effective dates.
+3. Keep calculations offline-first and local: no sign-up, no server, no real personal data in examples or tests.
+4. Add tests with worked examples and document any assumptions or exclusions.
+5. Open a pull request linking the issue.
