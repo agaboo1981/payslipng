@@ -84,3 +84,13 @@ node tests/tax.test.js
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+
+## Global open-source payroll: country packs
+
+PayslipNG is expanding from a Nigeria-only tool into a global, open-source, offline-first payroll and payslip project built around **country packs**.
+
+- **Nigeria is the first country pack** and the reference implementation (PAYE, pension, NHF/NHIS).
+- Each country pack should define its tax bands, statutory deductions, pension/social contributions, currency, payslip fields, and remittance outputs, with sources cited.
+- **Contributors: add your country.** Open or claim a country-pack issue, follow [CONTRIBUTING.md](CONTRIBUTING.md), include tests with worked examples, and keep calculations local/offline-first with no sign-up and no server.
+- Planned packs include Ghana, Kenya, and the UK — see the open `good first issue` country-pack issues.
