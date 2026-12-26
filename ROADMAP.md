@@ -27,3 +27,8 @@ PayslipNG is a small, early-stage open-source project. This roadmap is direction
 - Claiming official tax advice; always verify with current law and qualified professionals.
 
 Suggestions are welcome via GitHub Issues.
+
+
+## Global country packs
+
+PayslipNG is becoming a global open-source payroll project organized as country packs. **Nigeria is the first pack** and reference implementation. Contributors can add their country by claiming a country-pack issue and providing sourced tax/statutory rules, currency and payslip fields, remittance outputs, and tests with worked examples. Planned packs: Ghana, Kenya, and the UK. All packs stay offline-first and local: no sign-up, no server.
